@@ -1,0 +1,80 @@
+{
+  "products": [
+    {
+      "ob": "5148227",
+      "source": "pypeit_4most_lrsb_5148227_spec1d.fits",
+      "file": "pypeit_4most_lrsb_5148227_response_corrected.fits",
+      "assigned_fibres": 812,
+      "native_fibres": 811,
+      "inactive_fibre": 1052,
+      "samples_corrected": 1341256,
+      "red_edge_samples_corrected": 110327,
+      "samples_per_flag": {
+        "OUTSIDE": 3487920,
+        "INPUTBAD": 548703,
+        "TELMASK": 804,
+        "LOWTRANS": 81999,
+        "NOFIT": 77449,
+        "INACTIVE": 6144
+      },
+      "bytes": 219640320
+    },
+    {
+      "ob": "5148408",
+      "source": "spec1d_QMOST.2026-11-27T01:32:21.381-20261127T012954Z_4MOST LRS-B red_20261127T013221.381.fits",
+      "file": "pypeit_4most_lrsb_5148408_response_corrected.fits",
+      "assigned_fibres": 812,
+      "native_fibres": 811,
+      "inactive_fibre": 1052,
+      "samples_corrected": 1375668,
+      "red_edge_samples_corrected": 115967,
+      "samples_per_flag": {
+        "OUTSIDE": 3487925,
+        "INPUTBAD": 548707,
+        "TELMASK": 783,
+        "LOWTRANS": 46106,
+        "NOFIT": 77436,
+        "INACTIVE": 6144
+      },
+      "bytes": 219640320
+    },
+    {
+      "ob": "5148414",
+      "source": "pypeit_4most_lrsb_5148414_aperture_spec1d.fits",
+      "file": "pypeit_4most_lrsb_5148414_response_corrected.fits",
+      "assigned_fibres": 812,
+      "native_fibres": 811,
+      "inactive_fibre": 1052,
+      "samples_corrected": 1382002,
+      "red_edge_samples_corrected": 116865,
+      "samples_per_flag": {
+        "OUTSIDE": 3487916,
+        "INPUTBAD": 548705,
+        "TELMASK": 797,
+        "LOWTRANS": 39551,
+        "NOFIT": 77458,
+        "INACTIVE": 6144
+      },
+      "bytes": 219640320
+    },
+    {
+      "ob": "5148476",
+      "source": "pypeit_4most_lrsb_5148476_aperture_spec1d.fits",
+      "file": "pypeit_4most_lrsb_5148476_response_corrected.fits",
+      "assigned_fibres": 812,
+      "native_fibres": 811,
+      "inactive_fibre": 1052,
+      "samples_corrected": 1395459,
+      "red_edge_samples_corrected": 119721,
+      "samples_per_flag": {
+        "OUTSIDE": 3487923,
+        "INPUTBAD": 548703,
+        "TELMASK": 794,
+        "LOWTRANS": 25373,
+        "NOFIT": 77449,
+        "INACTIVE": 6144
+      },
+      "bytes": 219640320
+    }
+  ]
+}
