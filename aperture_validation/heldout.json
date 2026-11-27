@@ -1,0 +1,393 @@
+{
+  "training": {
+    "ob": "5148227",
+    "wave_nm": [
+      844.0,
+      886.0
+    ],
+    "wide_radius_px": 4.75,
+    "training_fibres": [
+      1317,
+      1739,
+      2163,
+      2025,
+      59
+    ],
+    "wide_to_boxcar": 1.013349531169947,
+    "wide_to_optimal": 1.0333095111125468
+  },
+  "held_out_ob": "5148408",
+  "n_fibers": 24,
+  "validation": {
+    "aperture_anchored_optimal_no_oh_cut": {
+      "p10_median_p90_percent": [
+        -0.5716891865645035,
+        -0.11166250969424363,
+        0.5491105171045607
+      ],
+      "median_absolute_percent": 0.38987033327101406
+    },
+    "aperture_anchored_optimal": {
+      "p10_median_p90_percent": [
+        -0.7017725061045144,
+        -0.03903356114635104,
+        0.5124067636159046
+      ],
+      "median_absolute_percent": 0.4161088759472409
+    },
+    "aperture_anchored_optimal_no_blank_subtraction": {
+      "p10_median_p90_percent": [
+        -1.0751022623121553,
+        -0.5340041590297884,
+        0.30562248705272793
+      ],
+      "median_absolute_percent": 0.5533799512988491
+    },
+    "boxcar": {
+      "p10_median_p90_percent": [
+        -1.8757962518678806,
+        -1.5345405475594653,
+        -0.852015500866582
+      ],
+      "median_absolute_percent": 1.5345405475594653
+    },
+    "native_optimal": {
+      "p10_median_p90_percent": [
+        -5.897310932151365,
+        -4.345055452707802,
+        -2.846390266305409
+      ],
+      "median_absolute_percent": 4.345055452707802
+    },
+    "single_optimal_scale": {
+      "p10_median_p90_percent": [
+        -2.762796364925325,
+        -1.1588360143397258,
+        0.389748976743125
+      ],
+      "median_absolute_percent": 1.1588360143397258
+    },
+    "joint_gaussian": {
+      "p10_median_p90_percent": [
+        2.3539686167712315,
+        3.9870680155895344,
+        5.808170013550833
+      ],
+      "median_absolute_percent": 3.9870680155895344
+    }
+  },
+  "fibers": [
+    {
+      "fiber": 1284,
+      "core_electrons": 8105.732097150089,
+      "matched_rows": 762,
+      "application_factor": 1.0553077540755977,
+      "native_optimal": 0.9507573553473145,
+      "boxcar": 0.991663336278829,
+      "joint_gaussian": 1.0403248595181254,
+      "single_optimal_scale": 0.9824266180405915,
+      "aperture_anchored_optimal": 1.0033416093424294,
+      "aperture_anchored_optimal_no_oh_cut": 1.0052435406703764,
+      "aperture_anchored_optimal_no_blank_subtraction": 1.0010623136171417
+    },
+    {
+      "fiber": 1268,
+      "core_electrons": 2256.2612178236077,
+      "matched_rows": 767,
+      "application_factor": 1.0484680215401252,
+      "native_optimal": 0.949436223299861,
+      "boxcar": 0.9819667794705499,
+      "joint_gaussian": 1.0369168095790924,
+      "single_optimal_scale": 0.9810614797305222,
+      "aperture_anchored_optimal": 0.9954535186217338,
+      "aperture_anchored_optimal_no_oh_cut": 0.9960899282856466,
+      "aperture_anchored_optimal_no_blank_subtraction": 0.9907101060992172
+    },
+    {
+      "fiber": 2414,
+      "core_electrons": 2777.9014468527917,
+      "matched_rows": 767,
+      "application_factor": 1.0488895802035925,
+      "native_optimal": 0.9462129146941148,
+      "boxcar": 0.9781829196953042,
+      "joint_gaussian": 1.0162281809799085,
+      "single_optimal_scale": 0.9777308042909537,
+      "aperture_anchored_optimal": 0.9924728668767278,
+      "aperture_anchored_optimal_no_oh_cut": 0.9915336842670721,
+      "aperture_anchored_optimal_no_blank_subtraction": 0.9888374081726518
+    },
+    {
+      "fiber": 2271,
+      "core_electrons": 2049.187727458781,
+      "matched_rows": 762,
+      "application_factor": 1.0597795384083224,
+      "native_optimal": 0.939668149078765,
+      "boxcar": 0.9821655813195688,
+      "joint_gaussian": 1.0214742059583697,
+      "single_optimal_scale": 0.9709680357326104,
+      "aperture_anchored_optimal": 0.9958410772876962,
+      "aperture_anchored_optimal_no_oh_cut": 0.9958699396042606,
+      "aperture_anchored_optimal_no_blank_subtraction": 0.9901807857867598
+    },
+    {
+      "fiber": 2283,
+      "core_electrons": 10040.439228724394,
+      "matched_rows": 764,
+      "application_factor": 1.123259558736635,
+      "native_optimal": 0.8843083604965583,
+      "boxcar": 0.982351699244091,
+      "joint_gaussian": 1.028741212400749,
+      "single_optimal_scale": 0.9137642396574364,
+      "aperture_anchored_optimal": 0.9933078187984812,
+      "aperture_anchored_optimal_no_oh_cut": 0.995392286549547,
+      "aperture_anchored_optimal_no_blank_subtraction": 0.9914504255209626
+    },
+    {
+      "fiber": 2202,
+      "core_electrons": 1508.4224295842664,
+      "matched_rows": 760,
+      "application_factor": 1.0482483171093069,
+      "native_optimal": 0.9471446220680988,
+      "boxcar": 0.9821405070733504,
+      "joint_gaussian": 1.0283591399895118,
+      "single_optimal_scale": 0.9786935463820651,
+      "aperture_anchored_optimal": 0.992842756142015,
+      "aperture_anchored_optimal_no_oh_cut": 0.9952616905155237,
+      "aperture_anchored_optimal_no_blank_subtraction": 0.9888496309155007
+    },
+    {
+      "fiber": 1547,
+      "core_electrons": 1321.4940428406908,
+      "matched_rows": 758,
+      "application_factor": 1.0366506374276954,
+      "native_optimal": 0.9634253544787351,
+      "boxcar": 0.9841601100241243,
+      "joint_gaussian": 1.0302641274551851,
+      "single_optimal_scale": 0.9955165820298538,
+      "aperture_anchored_optimal": 0.9987355078343841,
+      "aperture_anchored_optimal_no_oh_cut": 0.9968675155522494,
+      "aperture_anchored_optimal_no_blank_subtraction": 0.9944248229187824
+    },
+    {
+      "fiber": 1724,
+      "core_electrons": 1253.1525527884412,
+      "matched_rows": 761,
+      "application_factor": 1.0385913140433323,
+      "native_optimal": 0.9558682788953092,
+      "boxcar": 0.9797029014957784,
+      "joint_gaussian": 1.0126475599017637,
+      "single_optimal_scale": 0.9877077839533035,
+      "aperture_anchored_optimal": 0.9927564918302176,
+      "aperture_anchored_optimal_no_oh_cut": 0.9928003104584837,
+      "aperture_anchored_optimal_no_blank_subtraction": 0.9886980773598028
+    },
+    {
+      "fiber": 2114,
+      "core_electrons": 3199.615627572557,
+      "matched_rows": 757,
+      "application_factor": 1.0774271404886155,
+      "native_optimal": 0.9274172946496431,
+      "boxcar": 0.9834344436881389,
+      "joint_gaussian": 1.0303956974849242,
+      "single_optimal_scale": 0.9583091113317435,
+      "aperture_anchored_optimal": 0.9992245638140528,
+      "aperture_anchored_optimal_no_oh_cut": 0.9971989438929215,
+      "aperture_anchored_optimal_no_blank_subtraction": 0.9941019777866692
+    },
+    {
+      "fiber": 1659,
+      "core_electrons": 1730.7432693005112,
+      "matched_rows": 754,
+      "application_factor": 1.0449889770834768,
+      "native_optimal": 0.9587705196028832,
+      "boxcar": 0.9890439851055279,
+      "joint_gaussian": 1.056109727552462,
+      "single_optimal_scale": 0.9907066968799777,
+      "aperture_anchored_optimal": 1.0019046245376104,
+      "aperture_anchored_optimal_no_oh_cut": 1.0029424898548605,
+      "aperture_anchored_optimal_no_blank_subtraction": 0.99832580750177
+    },
+    {
+      "fiber": 1800,
+      "core_electrons": 1812.9082051458806,
+      "matched_rows": 758,
+      "application_factor": 1.0351111826011996,
+      "native_optimal": 0.9618856215732436,
+      "boxcar": 0.9816653635597249,
+      "joint_gaussian": 1.0431969486365245,
+      "single_optimal_scale": 0.9939255613740365,
+      "aperture_anchored_optimal": 0.9956585632737702,
+      "aperture_anchored_optimal_no_oh_cut": 0.9981468716653651,
+      "aperture_anchored_optimal_no_blank_subtraction": 0.9925380984197123
+    },
+    {
+      "fiber": 1812,
+      "core_electrons": 2513.5823452820664,
+      "matched_rows": 756,
+      "application_factor": 1.0521825570360912,
+      "native_optimal": 0.9504008101415183,
+      "boxcar": 0.9833720776114182,
+      "joint_gaussian": 1.0371770521617625,
+      "single_optimal_scale": 0.9820581964883007,
+      "aperture_anchored_optimal": 0.9999951546238754,
+      "aperture_anchored_optimal_no_oh_cut": 0.9966697694880062,
+      "aperture_anchored_optimal_no_blank_subtraction": 0.9948950939006218
+    },
+    {
+      "fiber": 1836,
+      "core_electrons": 907.3831962331981,
+      "matched_rows": 759,
+      "application_factor": 1.037775173199741,
+      "native_optimal": 0.9602665117369911,
+      "boxcar": 0.9819891265132018,
+      "joint_gaussian": 1.0360004621019465,
+      "single_optimal_scale": 0.9922525197807008,
+      "aperture_anchored_optimal": 0.9965407455357671,
+      "aperture_anchored_optimal_no_oh_cut": 0.9961126650489331,
+      "aperture_anchored_optimal_no_blank_subtraction": 0.9928046036175802
+    },
+    {
+      "fiber": 2061,
+      "core_electrons": 1340.1486128283684,
+      "matched_rows": 756,
+      "application_factor": 1.0383801520326683,
+      "native_optimal": 0.9604120055453494,
+      "boxcar": 0.9810606120191482,
+      "joint_gaussian": 1.0314835514664529,
+      "single_optimal_scale": 0.9924028599166855,
+      "aperture_anchored_optimal": 0.9972727643321798,
+      "aperture_anchored_optimal_no_oh_cut": 0.9938637156852826,
+      "aperture_anchored_optimal_no_blank_subtraction": 0.9937641320980632
+    },
+    {
+      "fiber": 1884,
+      "core_electrons": 8758.88669716176,
+      "matched_rows": 757,
+      "application_factor": 1.0574661227544087,
+      "native_optimal": 0.9456518213163261,
+      "boxcar": 0.9867225954460885,
+      "joint_gaussian": 1.0446588510660944,
+      "single_optimal_scale": 0.9771510211670623,
+      "aperture_anchored_optimal": 0.9999947649630202,
+      "aperture_anchored_optimal_no_oh_cut": 0.9998750423826884,
+      "aperture_anchored_optimal_no_blank_subtraction": 0.9992887539079474
+    },
+    {
+      "fiber": 482,
+      "core_electrons": 2128.9059846001114,
+      "matched_rows": 760,
+      "application_factor": 1.035923234420883,
+      "native_optimal": 0.9710051245038162,
+      "boxcar": 0.9908897534513599,
+      "joint_gaussian": 1.052150884533145,
+      "single_optimal_scale": 1.0033488304888158,
+      "aperture_anchored_optimal": 1.0058867692152456,
+      "aperture_anchored_optimal_no_oh_cut": 1.0044584602056001,
+      "aperture_anchored_optimal_no_blank_subtraction": 1.0035252957983944
+    },
+    {
+      "fiber": 494,
+      "core_electrons": 2742.1503577219373,
+      "matched_rows": 758,
+      "application_factor": 1.0333410263355645,
+      "native_optimal": 0.971763657122573,
+      "boxcar": 0.9866715793274855,
+      "joint_gaussian": 1.0416759029241203,
+      "single_optimal_scale": 1.0041326294582664,
+      "aperture_anchored_optimal": 1.004163254806641,
+      "aperture_anchored_optimal_no_oh_cut": 0.99961987814075,
+      "aperture_anchored_optimal_no_blank_subtraction": 1.002586402767565
+    },
+    {
+      "fiber": 671,
+      "core_electrons": 2015.533187296767,
+      "matched_rows": 757,
+      "application_factor": 1.0402451730431235,
+      "native_optimal": 0.966135864650852,
+      "boxcar": 0.9899269067652787,
+      "joint_gaussian": 1.052523765173465,
+      "single_optimal_scale": 0.9983173779706696,
+      "aperture_anchored_optimal": 1.0050181697068932,
+      "aperture_anchored_optimal_no_oh_cut": 1.003696400629489,
+      "aperture_anchored_optimal_no_blank_subtraction": 1.0025852335249708
+    },
+    {
+      "fiber": 233,
+      "core_electrons": 1122.762019924348,
+      "matched_rows": 757,
+      "application_factor": 1.0292869570411598,
+      "native_optimal": 0.9694282548310041,
+      "boxcar": 0.9851490790246864,
+      "joint_gaussian": 1.0394165007936653,
+      "single_optimal_scale": 1.0017194360581143,
+      "aperture_anchored_optimal": 0.9978198584847263,
+      "aperture_anchored_optimal_no_oh_cut": 0.999948005172619,
+      "aperture_anchored_optimal_no_blank_subtraction": 0.9937695699029284
+    },
+    {
+      "fiber": 983,
+      "core_electrons": 4779.90632131603,
+      "matched_rows": 760,
+      "application_factor": 1.0567731988363065,
+      "native_optimal": 0.948779338422028,
+      "boxcar": 0.9890339429338848,
+      "joint_gaussian": 1.0492964207020372,
+      "single_optimal_scale": 0.9803827143385513,
+      "aperture_anchored_optimal": 1.002644576454041,
+      "aperture_anchored_optimal_no_oh_cut": 1.0023073947662737,
+      "aperture_anchored_optimal_no_blank_subtraction": 0.9993486711225784
+    },
+    {
+      "fiber": 137,
+      "core_electrons": 3076.8906636755914,
+      "matched_rows": 759,
+      "application_factor": 1.0466352283130673,
+      "native_optimal": 0.9572306120505347,
+      "boxcar": 0.9890351268235872,
+      "joint_gaussian": 1.0574555950311297,
+      "single_optimal_scale": 0.989115495759902,
+      "aperture_anchored_optimal": 1.0018712801917686,
+      "aperture_anchored_optimal_no_oh_cut": 1.0023215954347062,
+      "aperture_anchored_optimal_no_blank_subtraction": 0.9975257191436396
+    },
+    {
+      "fiber": 1002,
+      "core_electrons": 8803.560122502879,
+      "matched_rows": 762,
+      "application_factor": 1.067085845336872,
+      "native_optimal": 0.944197287744503,
+      "boxcar": 0.9934494133961116,
+      "joint_gaussian": 1.0661502905685862,
+      "single_optimal_scale": 0.975648037793065,
+      "aperture_anchored_optimal": 1.0075395609576245,
+      "aperture_anchored_optimal_no_oh_cut": 1.0066281486965503,
+      "aperture_anchored_optimal_no_blank_subtraction": 1.0054924219447594
+    },
+    {
+      "fiber": 1164,
+      "core_electrons": 5507.327863558779,
+      "matched_rows": 762,
+      "application_factor": 1.0297946830859646,
+      "native_optimal": 0.9753038223173289,
+      "boxcar": 0.9916460963797007,
+      "joint_gaussian": 1.0583500308945277,
+      "single_optimal_scale": 1.0077907158249173,
+      "aperture_anchored_optimal": 1.0043626906158036,
+      "aperture_anchored_optimal_no_oh_cut": 1.005597204242761,
+      "aperture_anchored_optimal_no_blank_subtraction": 1.0032575772003682
+    },
+    {
+      "fiber": 6,
+      "core_electrons": 3220.4673749128915,
+      "matched_rows": 761,
+      "application_factor": 1.0339146333354117,
+      "native_optimal": 0.9721977231527401,
+      "boxcar": 0.9910919250851457,
+      "joint_gaussian": 1.0617551939074215,
+      "single_optimal_scale": 1.004581154015689,
+      "aperture_anchored_optimal": 1.0051694524629873,
+      "aperture_anchored_optimal_no_oh_cut": 1.005785463144716,
+      "aperture_anchored_optimal_no_blank_subtraction": 1.0019645805789636
+    }
+  ]
+}
