@@ -1,0 +1,4 @@
+# .git stays: setuptools_scm versions the install and lists its package data from it.
+doc
+**/__pycache__
+*.egg-info
