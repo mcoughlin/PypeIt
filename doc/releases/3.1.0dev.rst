@@ -65,6 +65,10 @@ Instrument-specific Updates
   wavelength calibration, and relative fiber throughput.
 - Added an opt-in wide-aperture normalization for bright, isolated
   4MOST LRS-B red optimal spectra.
+- Added experimental commissioning adapters for the other 4MOST LRS
+  channels: LRS-A red and the blue and green channels of LRS-A and LRS-B
+  (``vista_4most_lrsa_red``, ``vista_4most_lrs{a,b}_{blue,green}``), each
+  with its own imported calibrations.
 
 
 Script Changes

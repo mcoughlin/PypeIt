@@ -1,5 +1,39 @@
-VISTA/4MOST LRS-B red
-=====================
+VISTA/4MOST low-resolution spectrographs
+========================================
+
+Each low-resolution spectrograph (LRS-A and LRS-B) writes its blue, green
+and red detectors as the ``BLUE_DATA``, ``GREEN_DATA`` and ``RED_DATA``
+extensions of one raw file. There is one experimental adapter per
+detector, ``vista_4most_lrs{a,b}_{blue,green,red}``. All six share the
+``Fiber`` pipeline, select their spectrograph's ``FIB_ROOT`` from
+``FIBINFO``, and read the trace calibration NPZ named by their own
+environment variable, for example ``PYPEIT_4MOST_LRSB_GREEN_TRACE``.
+The dispersion runs in opposite directions on the two spectrographs, so
+``specflip`` is set per detector.
+
+Blue and green adapters
+-----------------------
+
+The blue and green adapters follow the red ones. Their seed
+calibrations come from the same day's lamp flat (traces), ThAr and
+Fabry–Pérot exposures (wavelengths), and twilight flats (scalar fibre
+throughput). The blue detector needs a higher-order pixel-to-wavelength
+map than red or green: ThAr lines alone fit with 0.096 Angstrom rms at
+degree 4 and 0.075 Angstrom at degree 6.
+
+LRS-A commissioning adapter
+---------------------------
+
+The experimental ``vista_4most_lrsa_red`` adapter uses the same
+``Fiber`` pipeline for the first low-resolution spectrograph. It reads
+``CCDLRA`` exposures, selects ``FIB_ROOT=2`` from ``FIBINFO``, and uses
+the detector's native dispersion direction. Set
+``PYPEIT_4MOST_LRSA_TRACE`` to the LRS-A commissioning trace NPZ and seed
+the reduction with LRS-A trace, ThAr/Fabry–Pérot wavelength, and twilight
+calibrations. The BOSS response is fitted independently for this arm.
+
+LRS-B commissioning adapter
+---------------------------
 
 The experimental ``vista_4most_lrsb_red`` adapter reduces unbinned red
 exposures from the second 4MOST low-resolution spectrograph (LRS-B).

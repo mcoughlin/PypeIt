@@ -4,9 +4,25 @@ from types import SimpleNamespace
 
 import numpy as np
 import pytest
+from astropy.table import Table
 
 from pypeit import PypeItError
+from pypeit.spectrographs.util import load_spectrograph
 from pypeit.spectrographs.vista_4most import VISTA4MOSTLRSBRedSpectrograph
+
+
+@pytest.mark.parametrize('arm,channel,selected,root,flip', (
+    ('a', 'blue', 0, 2, False), ('a', 'green', 0, 2, True), ('a', 'red', 0, 2, False),
+    ('b', 'blue', 1, 3, True), ('b', 'green', 1, 3, False), ('b', 'red', 1, 3, True)))
+def test_adapter_selects_its_own_detector(arm, channel, selected, root, flip):
+    spectrograph = load_spectrograph(f'vista_4most_lrs{arm}_{channel}')
+    frames = Table(dict(decker=['CCDLRA', 'CCDLRB'], idname=['OBJECT', 'OBJECT'],
+                        exptime=[1200., 1200.]))
+    np.testing.assert_array_equal(np.flatnonzero(spectrograph.check_frame_type('science', frames)),
+                                  [selected])
+    assert spectrograph.channel == channel.upper(), 'Read the extension of this channel.'
+    assert spectrograph.fiber_root == root, 'The adapter must use its own FIBINFO root.'
+    assert spectrograph.get_detector_par(1).specflip == flip, 'Use the channel-specific dispersion.'
 
 
 def _spectrum(fiber, name, column, n=400):
