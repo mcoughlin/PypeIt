@@ -1,3 +1,4 @@
+#!/usr/bin/env zsh
 # Calibrate and reduce one night of one LRS detector: reduce_night.zsh <CCDLRA|CCDLRB> <night dir> [channels]
 # The night directory holds manifest.csv and raw/ (see night_manifest.py); spec1d files land in <night dir>/redux_<channel>/Science.
 set -u

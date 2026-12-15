@@ -1,3 +1,4 @@
+#!/usr/bin/env zsh
 # Trace, extract and wavelength-calibrate every channel of one night: calibrate_night.zsh <CCDLRA|CCDLRB> <night dir> [channels]
 set -u
 detector="$1"; night="${2:A}"; shift 2

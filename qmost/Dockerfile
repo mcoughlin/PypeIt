@@ -15,6 +15,7 @@ ENV PIP_NO_CACHE_DIR=1 \
     PYTHONUNBUFFERED=1 \
     MPLBACKEND=Agg \
     NUMBA_CACHE_DIR=/tmp/numba \
+    XDG_CACHE_HOME=/opt/cache \
     PATH=/opt/qmost:$PATH
 
 # The calibration drivers are zsh scripts.
@@ -22,15 +23,24 @@ RUN apt-get update \
     && apt-get install -y --no-install-recommends git zsh ca-certificates \
     && rm -rf /var/lib/apt/lists/*
 
-WORKDIR /src
-COPY . .
-RUN python -m pip install --upgrade pip \
-    && pip install . numba requests "gaiaxpy==${GAIAXPY_VERSION}" \
-    && cp -r qmost /opt/qmost \
+# Install from the build context without copying it, and its .git, into the image.
+RUN --mount=type=bind,source=.,target=/src,rw \
+    python -m pip install --upgrade pip \
+    && pip install /src numba requests "gaiaxpy==${GAIAXPY_VERSION}" \
+    && cp -r /src/qmost /opt/qmost \
     && chmod +x /opt/qmost/*.zsh /opt/qmost/*.py
 
-# Fail the build unless every adapter loads, the scripts import, and the extraction recovers a known fibre.
+# Importing PypeIt looks up observatory sites, which astropy downloads unless they are
+# cached. OSG workers have no network, so the site registry ships in the image.
+RUN mkdir -p /opt/cache/astropy \
+    && python -c "from astropy.coordinates import EarthLocation; EarthLocation.get_site_names()" \
+    && chmod -R a+rX /opt/cache
+
+# Fail the build unless, without internet, every adapter loads, the scripts import, and the
+# extraction recovers a known fibre.
 RUN cd /opt/qmost && python - <<'PY'
+from astropy.utils.data import conf
+conf.allow_internet = False
 import numpy as np
 from pypeit.spectrographs.util import load_spectrograph
 import comb_model, extract_arm, night_manifest, qa_spec1d, seed_arm, wave_arm, xp_response  # noqa: F401

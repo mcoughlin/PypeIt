@@ -1,3 +1,4 @@
+#!/usr/bin/env zsh
 # Seed calibrations and reduce the science in one night's data directory for one LRS detector.
 #   run_arm.zsh <spectrograph> <data dir> <redux dir> <extractions.npz> <wavelengths.npy> <first> <stop>
 set -eu
